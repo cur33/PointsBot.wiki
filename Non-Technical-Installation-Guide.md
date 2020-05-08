@@ -1,6 +1,4 @@
-# Non-Technical Installation Guide
-
-**INCOMPLETE**
+## INCOMPLETE
 
 This guide assumes little to no technical knowledge or experience.
 
